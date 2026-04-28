@@ -8,5 +8,5 @@
 ---
 
 ### 💻 Software Development
-*   [App Name](https://github.com) – *A full-stack web app built with React.*
-*   [Tool Name](https://github.com) – *Automation script for daily tasks.*
+*   [Diary]([https://github.com](https://github.com/Shubhangi-2503/diary))
+
