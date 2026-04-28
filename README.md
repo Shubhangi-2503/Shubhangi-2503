@@ -8,5 +8,5 @@
 ---
 
 ### 💻 Software Development
-*   [Diary]([https://github.com](https://github.com/Shubhangi-2503/diary))
+*   [Diary](https://github.com/Shubhangi-2503/diary)
 
